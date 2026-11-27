@@ -1,12 +1,7 @@
-
 name: BET OF THRONES Auto Posting
 
 on:
   schedule:
-    - cron: '0 9,14,18 * * *'
-  workflow_dispatch:
-    workflow_dispatch:
-  
     - cron: '0 9,14,18 * * *'
   workflow_dispatch:
 
@@ -26,4 +21,5 @@ jobs:
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
         run: python bot.py
+
         
