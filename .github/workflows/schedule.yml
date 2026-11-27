@@ -3,7 +3,6 @@ name: BET OF THRONES Auto Posting
 on:
   schedule:
     - cron: '0 9,14,18 * * *'
-  workflow_dispatch:
 
 jobs:
   publish:
